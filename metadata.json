@@ -1,0 +1,6 @@
+{
+  "name": "مشروع مياه القرية",
+  "description": "نظام إدارة مشروع مياه القرية: تسجيل قراءات العدادات، احتساب الفواتير، سندات القبض، والمزامنة المحاسبية للأدوار المتعددة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
